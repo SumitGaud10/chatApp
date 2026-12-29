@@ -1,6 +1,6 @@
 import { ErrorRequestHandler } from "express";
 import mongoose from "mongoose";
-import { AppError } from "../utils/AppError";
+import { AppError } from "../utils/AppError.js";
 
 export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
   if (err instanceof AppError) {

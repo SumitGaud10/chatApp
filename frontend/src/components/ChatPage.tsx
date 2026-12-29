@@ -1,5 +1,4 @@
 import { authClient } from "#lib/auth-client";
-import React from "react";
 
 function ChatPage() {
   const { data: session } = authClient.useSession();

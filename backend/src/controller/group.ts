@@ -1,5 +1,5 @@
-import Chat from "../model/chat";
-import { asyncHandler } from "../utils/asynchandler";
+import Chat from "../model/chat.js";
+import { asyncHandler } from "../utils/asynchandler.js";
 
 export const createGroup = asyncHandler(async (req, res) => {
   const { groupName, groupMembers, groupAdmin } = req.body;
